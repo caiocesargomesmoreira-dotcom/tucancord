@@ -1,0 +1,19 @@
+﻿TucanCord - Projeto Android (para gerar APK)
+============================================
+
+COMO GERAR O APK (recomendado):
+1. Instale o Android Studio (com Android SDK).
+2. Extraia este ZIP.
+3. No Android Studio: File > Open > selecione a pasta TucanCord-Android.
+4. Aguarde o Gradle Sync terminar.
+5. Menu: Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. O APK sai em: app\build\outputs\apk\debug\app-debug.apk
+
+ALTERNATIVA (linha de comando, requer JDK + Android SDK + Gradle):
+- Execute Gerar-APK.bat (ou: gradle assembleDebug)
+
+OBSERVACOES:
+- O APK nao foi compilado automaticamente neste ambiente porque nao ha Java/Gradle/Android SDK instalados.
+- O projeto ja esta completo e pronto para build: basta abrir no Android Studio.
+- O app carrega o TucanCord local (assets) dentro de um WebView.
+- Pacote: com.tucancord.app | Min SDK: 24 | Target: 34

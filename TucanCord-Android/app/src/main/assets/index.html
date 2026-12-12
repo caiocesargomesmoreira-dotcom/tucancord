@@ -1,0 +1,396 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d4162a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="TucanCord">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="tucancord.png">
+  <link rel="apple-touch-icon" href="tucancord.png">
+  <title>TucanCord â€” A nova geraÃ§Ã£o da comunicaÃ§Ã£o</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ==================== LOGIN / FIRST SCREEN ==================== -->
+  <div id="login-screen" class="login-screen">
+    <div class="login-bg">
+      <div class="login-orb orb-a"></div>
+      <div class="login-orb orb-b"></div>
+      <div class="login-grid"></div>
+    </div>
+    <div class="login-shell">
+      <div class="login-brand-panel">
+        <div class="login-brand-top">
+          <img src="tucancord.png" alt="TucanCord" class="login-logo">
+          <div>
+            <p class="brand-kicker">A NOVA GERAÃ‡ÃƒO DA COMUNICAÃ‡ÃƒO</p>
+            <h1 class="brand-name">Tucan<span>Cord</span></h1>
+          </div>
+        </div>
+        <p class="brand-tagline" data-i18n="login.tagline">Tudo o que vocÃª ama em apps de comunidade â€” com mais liberdade, mais personalizaÃ§Ã£o e zero paywall.</p>
+        <ul class="brand-points">
+          <li><span class="bp-icon">âœ¦</span><span data-i18n="login.point1">Todos os recursos premium, gratuitos para todos.</span></li>
+          <li><span class="bp-icon">âœ¦</span><span data-i18n="login.point2">PersonalizaÃ§Ã£o total: temas, cores, perfis e sons.</span></li>
+          <li><span class="bp-icon">âœ¦</span><span data-i18n="login.point3">ModeraÃ§Ã£o, mÃºsica, automaÃ§Ãµes e comunidade nativos.</span></li>
+        </ul>
+        <div class="brand-preview-cards">
+          <div class="mini-card"><span class="mini-ico">ðŸŽ¨</span><span data-i18n="login.mini1">Temas livres</span></div>
+          <div class="mini-card"><span class="mini-ico">ðŸŽµ</span><span data-i18n="login.mini2">MÃºsica nativa</span></div>
+          <div class="mini-card"><span class="mini-ico">ðŸ›¡ï¸</span><span data-i18n="login.mini3">ModeraÃ§Ã£o pro</span></div>
+          <div class="mini-card"><span class="mini-ico">ðŸš€</span><span data-i18n="login.mini4">500 MB uploads</span></div>
+        </div>
+      </div>
+
+      <div class="login-card">
+        <div class="login-card-header">
+          <h2 data-i18n="login.welcome">Boas-vindas de volta!</h2>
+          <p data-i18n="login.welcomeSub">Estamos muito felizes em te ver por aqui.</p>
+        </div>
+        <form id="login-form" class="login-form" autocomplete="on">
+          <label class="field">
+            <span data-i18n="login.email">E-MAIL OU NÃšMERO DE TELEFONE</span>
+            <input type="text" id="login-email" placeholder="voce@exemplo.com" required>
+          </label>
+          <label class="field">
+            <span data-i18n="login.password">SENHA</span>
+            <input type="password" id="login-password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required>
+          </label>
+          <a class="link-muted" href="#" id="forgot-link" data-i18n="login.forgot">Esqueceu sua senha?</a>
+          <button type="submit" class="btn-primary btn-full" id="login-btn">
+            <span data-i18n="login.enter">Entrar</span>
+          </button>
+          <p class="login-register"><span data-i18n="login.needAccount">Precisando de uma conta?</span> <a href="#" id="register-link" data-i18n="login.register">Registre-se</a></p>
+        </form>
+
+        <div class="login-downloads">
+          <p class="login-downloads-title" data-i18n="login.downloadTitle">Baixar o TucanCord</p>
+          <div class="login-downloads-row">
+            <a class="download-btn download-win" href="TucanCord-Windows.zip" download="TucanCord-Windows.zip">
+              <span class="dl-ico" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3V5.5Zm8-1.1 10-1.4V11H11V4.4ZM3 12.5h7V19.5L3 18.5v-6Zm8 0h10v7.9l-10-1.4v-6.5Z"/></svg>
+              </span>
+              <span class="dl-text">
+                <strong data-i18n="login.downloadWin">Baixar para Windows</strong>
+                <small data-i18n="login.downloadWinSub">EXE + .bat (pacote)</small>
+              </span>
+            </a>
+            <button class="download-btn download-android is-soon" type="button" disabled aria-disabled="true" title="Em breve">
+              <span class="dl-ico" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.63.63 0 10-1.09-.63l-1.86 3.23A8.2 8.2 0 0012 7.9a8.2 8.2 0 00-4.49.99L5.65 5.67a.63.63 0 10-1.09.63L6.4 9.48A7.86 7.86 0 004 15.25V18c0 .55.45 1 1 1h1v2.25c0 .97.78 1.75 1.75 1.75S9.5 22.22 9.5 21.25V19h5v2.25c0 .97.78 1.75 1.75 1.75S18 22.22 18 21.25V19h1c.55 0 1-.45 1-1v-2.75a7.86 7.86 0 00-2.4-5.77ZM9 14.25a.75.75 0 110-1.5.75.75 0 010 1.5Zm6 0a.75.75 0 110-1.5.75.75 0 010 1.5Z"/></svg>
+              </span>
+              <span class="dl-text">
+                <strong data-i18n="login.downloadAndroid">Android (APK)</strong>
+                <small data-i18n="login.downloadAndroidSoon">Em breve</small>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="language-picker">
+          <label class="lang-label" for="language-select">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.8 4 5.8 4 9s-1.5 6.2-4 9c-2.5-2.8-4-5.8-4-9s1.5-6.2 4-9Z" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Select your language.</span>
+          </label>
+          <div class="lang-select-wrap">
+            <select id="language-select" class="lang-select" aria-label="Select your language">
+              <option value="pt-BR">PortuguÃªs (Brasil)</option>
+              <option value="pt-PT">PortuguÃªs (Portugal)</option>
+              <option value="en-US">English (United States)</option>
+              <option value="en-GB">English (United Kingdom)</option>
+              <option value="es">EspaÃ±ol</option>
+              <option value="fr">FranÃ§ais</option>
+              <option value="de">Deutsch</option>
+              <option value="it">Italiano</option>
+              <option value="ru">Ð ÑƒÑÑÐºÐ¸Ð¹</option>
+              <option value="ja">æ—¥æœ¬èªž</option>
+              <option value="ko">í•œêµ­ì–´</option>
+              <option value="zh-CN">ä¸­æ–‡ç®€ä½“</option>
+              <option value="zh-TW">ä¸­æ–‡ç¹é«”</option>
+              <option value="tr">TÃ¼rkÃ§e</option>
+              <option value="pl">Polski</option>
+              <option value="nl">Nederlands</option>
+              <option value="uk">Ð£ÐºÑ€Ð°Ñ—Ð½ÑÑŒÐºÐ°</option>
+              <option value="ar">Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©</option>
+              <option value="hi">à¤¹à¤¿à¤¨à¥à¤¦à¥€</option>
+              <option value="id">Bahasa Indonesia</option>
+              <option value="vi">Tiáº¿ng Viá»‡t</option>
+              <option value="th">à¹„à¸—à¸¢</option>
+            </select>
+            <span class="lang-caret">â–¾</span>
+          </div>
+          <p class="lang-note" data-i18n="login.langNote">A interface inteira muda instantaneamente. VocÃª pode alterar o idioma depois em ConfiguraÃ§Ãµes.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="novelties" id="novelties-section">
+      <div class="novelties-inner">
+        <div class="novelties-header">
+          <p class="novelties-eyebrow" data-i18n="guide.eyebrow">PRIMEIROS PASSOS</p>
+          <h2 data-i18n="guide.title">Bem-vindo ao TucanCord!</h2>
+          <p class="novelties-sub" data-i18n="guide.subtitle">ConheÃ§a os recursos que tornam o TucanCord diferente. Clique em um item para ir direto atÃ© ele apÃ³s entrar.</p>
+        </div>
+        <div class="novelties-grid" id="novelties-grid"></div>
+        <p class="novelties-foot" data-i18n="guide.footer">VocÃª pode rever este guia depois em <strong>ConfiguraÃ§Ãµes &gt; Ajuda &gt; Novidades do TucanCord</strong>. Nada Ã© obrigatÃ³rio.</p>
+      </div>
+    </section>
+  </div>
+  <!-- MAIN APP -->
+  <div id="app" class="app hidden" aria-hidden="true">
+    <nav class="server-rail" aria-label="Servidores">
+      <button class="server-pill home-pill active" data-tooltip="Mensagens diretas" data-nav="home" id="home-pill"><img src="tucancord.png" alt="Home" class="home-pill-logo"></button>
+      <div class="rail-sep"></div>
+      <div class="server-list" id="server-list"></div>
+      <button class="server-pill add-pill" data-tooltip="Adicionar um servidor" id="add-server-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="rail-spacer"></div>
+      <button class="server-pill nav-pill" data-tooltip="Explorar servidores" data-nav="explore" id="rail-explore"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      <button class="server-pill nav-pill" data-tooltip="Procurar amigos" data-nav="find-friends" id="rail-find-friends"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M16 21v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="3.5" stroke="currentColor" stroke-width="1.8"/><path d="M19 8v6M16 11h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </nav>
+    <aside class="sidebar">
+      <div class="sidebar-header" id="sidebar-header">
+        <div class="sidebar-header-title" id="sidebar-header-title"><span class="sidebar-header-name">TucanCord</span></div>
+        <button class="sidebar-header-btn" id="sidebar-header-btn" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="sidebar-search"><button class="sidebar-search-btn" id="quick-search-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-i18n="sidebar.search">Buscar ou iniciar conversa</span></button></div>
+      <div class="sidebar-nav" id="sidebar-nav">
+        <button class="sidebar-nav-item active" data-nav="home"><span class="sni-ico">ðŸ‘¥</span><span data-i18n="nav.friends">Amigos</span></button>
+        <button class="sidebar-nav-item" data-nav="nitro-free"><span class="sni-ico">âœ¨</span><span data-i18n="nav.premiumFree">Tudo grÃ¡tis</span><span class="nav-badge-free">FREE</span></button>
+        <button class="sidebar-nav-item" data-nav="shop"><span class="sni-ico">ðŸŽ</span><span data-i18n="nav.shop">Loja de temas</span></button>
+      </div>
+      <div class="sidebar-section-label"><span id="sidebar-section-title" data-i18n="sidebar.dmTitle">MENSAGENS DIRETAS</span><button class="icon-btn tiny" id="new-dm-btn" data-tooltip="Nova MD">+</button></div>
+      <div class="channel-list" id="channel-list"></div>
+      <div class="user-panel">
+        <div class="user-panel-left" id="user-panel-left">
+          <div class="avatar-wrap small" id="me-avatar-wrap"><img src="https://api.dicebear.com/9.x/thumbs/svg?seed=Tucano&backgroundColor=d4162a" alt="avatar" class="avatar-img" id="me-avatar"><span class="status-dot online" id="me-status-dot"></span></div>
+          <div class="user-panel-meta"><span class="user-panel-name" id="me-name">VocÃª</span><span class="user-panel-status" id="me-status-text" data-i18n="status.online">Online</span></div>
+        </div>
+        <div class="user-panel-actions">
+          <button class="icon-btn" id="btn-mute-mic" data-tooltip="Microfone"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 1 0 6 0V6a3 3 0 0 0-3-3Z" stroke="currentColor" stroke-width="1.7"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+          <button class="icon-btn" id="btn-deafen" data-tooltip="Ãudio"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 9v6h3l4 4V5L7 9H4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M16 9l4 4m0-4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+          <button class="icon-btn" id="btn-open-settings" data-tooltip="ConfiguraÃ§Ãµes"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z" stroke="currentColor" stroke-width="1.7"/><path d="M19 12a7 7 0 0 0-.1-1l2.1-1.6-1.8-3.1-2.5 1a7 7 0 0 0-1.7-1l-.4-2.7h-3.6l-.4 2.7c-.6.2-1.2.6-1.7 1l-2.5-1-1.8 3.1L5 11a7 7 0 0 0 0 2l-2.1 1.6 1.8 3.1 2.5-1c.5.4 1.1.8 1.7 1l.4 2.7h3.6l.4-2.7c.6-.2 1.2-.6 1.7-1l2.5 1 1.8-3.1L19 13c.1-.3.1-.7.1-1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar" id="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">â˜°</button>
+          <div class="topbar-icon" id="topbar-icon">#</div>
+          <h2 class="topbar-title" id="topbar-title">geral</h2>
+          <div class="topbar-divider"></div>
+          <p class="topbar-topic" id="topbar-topic">Bem-vindo ao TucanCord!</p>
+        </div>
+        <div class="topbar-right">
+          <button class="icon-btn topbar-btn" id="tb-voice" data-tooltip="Chamada de voz"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92Z" stroke="currentColor" stroke-width="1.7"/></svg></button>
+          <button class="icon-btn topbar-btn" id="tb-video" data-tooltip="Chamada de vÃ­deo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M15 10l5-3v10l-5-3v-4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><rect x="2" y="6" width="13" height="12" rx="2.5" stroke="currentColor" stroke-width="1.7"/></svg></button>
+          <button class="icon-btn topbar-btn" id="tb-pin" data-tooltip="Mensagens fixadas"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m9 4 6 0-1 2v4l2 2v2h-4v6l-1-1-1 1v-6H6v-2l2-2V6L9 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></button>
+          <button class="icon-btn topbar-btn" id="tb-members" data-tooltip="Membros"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M17 20v-1a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v1" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="7" r="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M23 20v-1a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+          <div class="topbar-search"><input type="text" id="global-search-input" placeholder="Buscar" data-i18n-placeholder="top.search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <button class="icon-btn topbar-btn" id="tb-notifs" data-tooltip="NotificaÃ§Ãµes" data-nav="notifications"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 4a4 4 0 0 0-4 4v3l-2 3h12l-2-3V8a4 4 0 0 0-4-4Z" stroke="currentColor" stroke-width="1.7"/><path d="M9 17a3 3 0 0 0 6 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span class="dot-badge" id="notif-dot"></span></button>
+          <button class="icon-btn topbar-btn" id="tb-help" data-tooltip="Novidades do TucanCord"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 9a2.8 2.8 0 0 1 5.1 1.5c0 1.8-1.8 2.2-2.3 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.5" r=".8" fill="currentColor"/></svg></button>
+        </div>
+      </header>
+      <div class="content-wrap">
+        <div class="center-col">
+          <div id="view-chat" class="view active-view">
+            <div class="chat-banner" id="chat-banner" style="display:none;"></div>
+            <div class="messages" id="messages"></div>
+            <div class="typing-indicator" id="typing-indicator"></div>
+            <div class="composer">
+              <div class="composer-left"><button class="icon-btn composer-btn" id="btn-attach" data-tooltip="Anexar arquivo (atÃ© 500 MB)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button></div>
+              <input type="file" id="file-input" hidden multiple>
+              <div class="composer-input-wrap"><textarea id="message-input" class="composer-input" rows="1" placeholder="Conversar em #geral" data-i18n-placeholder="chat.placeholder"></textarea></div>
+              <div class="composer-right">
+                <button class="icon-btn composer-btn" id="btn-gif" data-tooltip="GIFs">GIF</button>
+                <button class="icon-btn composer-btn" id="btn-sticker" data-tooltip="Figurinhas"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h7l6 6v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Z" stroke="currentColor" stroke-width="1.7"/><path d="M14 4v4a2 2 0 0 0 2 2h4" stroke="currentColor" stroke-width="1.7"/><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+                <button class="icon-btn composer-btn" id="btn-emoji" data-tooltip="Emojis"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg></button>
+                <button class="icon-btn composer-btn" id="btn-translate" data-tooltip="Traduzir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="m5 8 6 6M4 6h7M7 6c0 4-2 6-3 7M10 4l1 2M14 5h6M13 19l4-9 4 9M14.5 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+              </div>
+            </div>
+            <div class="composer-hint" id="composer-hint"><span data-i18n="chat.hint">Dica: use o botÃ£o + para enviar arquivos de atÃ© 500 MB. Tudo grÃ¡tis, sem Nitro.</span></div>
+          </div>
+          <div id="view-explore" class="view">
+            <div class="explore-hero">
+              <h2 data-i18n="explore.title">Explorar servidores</h2>
+              <p data-i18n="explore.subtitle">Encontre comunidades incrÃ­veis. Sem paywalls, sem limites artificiais.</p>
+              <div class="explore-search"><input type="text" id="explore-search-input" placeholder="Explorar comunidades" data-i18n-placeholder="explore.search"><button class="btn-primary" id="explore-search-btn" data-i18n="explore.searchBtn">Buscar</button></div>
+              <div class="explore-tags" id="explore-tags">
+                <button class="tag active" data-tag="all" data-i18n="explore.all">Todos</button>
+                <button class="tag" data-tag="games" data-i18n="explore.games">Jogos</button>
+                <button class="tag" data-tag="music" data-i18n="explore.music">MÃºsica</button>
+                <button class="tag" data-tag="study" data-i18n="explore.study">Estudos</button>
+                <button class="tag" data-tag="tech" data-i18n="explore.tech">Tecnologia</button>
+                <button class="tag" data-tag="art" data-i18n="explore.art">Arte</button>
+              </div>
+            </div>
+            <div class="explore-grid" id="explore-grid"></div>
+          </div>
+          <div id="view-find-friends" class="view">
+            <div class="explore-hero find-hero">
+              <div class="find-hero-top">
+                <div>
+                  <p class="novelties-eyebrow" data-i18n="find.eyebrow">COMUNIDADE</p>
+                  <h2 data-i18n="find.title">Procurar amigos</h2>
+                  <p data-i18n="find.subtitle">Um mural comunitÃ¡rio para conhecer pessoas com interesses em comum. Cada conta pode ter uma publicaÃ§Ã£o ativa por vez.</p>
+                </div>
+                <button class="btn-primary" id="btn-create-friend-post" data-i18n="find.create">+ Criar minha publicaÃ§Ã£o</button>
+              </div>
+              <div class="find-filters">
+                <input type="text" id="friend-filter-text" class="filter-input" placeholder="Filtrar por interesse, jogo ou nome..." data-i18n-placeholder="find.filter">
+                <select id="friend-filter-lang" class="filter-select"><option value="all" data-i18n="find.anyLang">Qualquer idioma</option><option value="pt">PortuguÃªs</option><option value="en">English</option><option value="es">EspaÃ±ol</option><option value="ja">æ—¥æœ¬èªž</option></select>
+                <select id="friend-filter-game" class="filter-select"><option value="all" data-i18n="find.anyGame">Qualquer jogo</option><option value="Minecraft">Minecraft</option><option value="Valorant">Valorant</option><option value="Fortnite">Fortnite</option><option value="Genshin Impact">Genshin Impact</option><option value="Roblox">Roblox</option></select>
+              </div>
+            </div>
+            <div class="find-layout">
+              <div class="friend-posts" id="friend-posts"></div>
+              <aside class="find-aside">
+                <div class="panel-card"><h3 data-i18n="find.yourPost">Sua publicaÃ§Ã£o</h3><p class="muted" data-i18n="find.yourPostDesc">Mantenha apenas uma publicaÃ§Ã£o ativa. VocÃª pode apagar e criar outra quando quiser.</p><div id="my-friend-post-slot" class="my-post-slot"></div></div>
+                <div class="panel-card"><h3 data-i18n="find.safety">SeguranÃ§a e privacidade</h3><ul class="check-list"><li data-i18n="find.s1">Denuncie e bloqueie com um clique.</li><li data-i18n="find.s2">Idade Ã© opcional e nunca pÃºblica por padrÃ£o.</li><li data-i18n="find.s3">Filtros anti-spam e moderaÃ§Ã£o ativa.</li><li data-i18n="find.s4">VocÃª controla quem pode te adicionar.</li></ul></div>
+                <div class="panel-card"><h3 data-i18n="find.reco">RecomendaÃ§Ãµes para vocÃª</h3><div id="friend-recos" class="reco-list"></div></div>
+              </aside>
+            </div>
+          </div>
+          <div id="view-notifications" class="view">
+            <div class="simple-page">
+              <div class="simple-page-header"><h2 data-i18n="notif.title">NotificaÃ§Ãµes</h2><p data-i18n="notif.subtitle">MenÃ§Ãµes, respostas, eventos e atividades importantes â€” tudo em um sÃ³ lugar.</p></div>
+              <div class="notif-filters"><button class="tag active" data-notif="all" data-i18n="notif.all">Todas</button><button class="tag" data-notif="mentions" data-i18n="notif.mentions">MenÃ§Ãµes</button><button class="tag" data-notif="friends" data-i18n="notif.friends">Amigos</button><button class="tag" data-notif="servers" data-i18n="notif.servers">Servidores</button></div>
+              <div class="notif-list" id="notif-list"></div>
+            </div>
+          </div>
+          <div id="view-activities" class="view">
+            <div class="simple-page">
+              <div class="simple-page-header"><h2 data-i18n="act.title">Atividades</h2><p data-i18n="act.subtitle">Assista, jogue, ouÃ§a mÃºsica e participe de eventos com amigos â€” direto no TucanCord.</p></div>
+              <div class="activities-grid">
+                <div class="activity-card"><div class="activity-art art-music">ðŸŽµ</div><h3 data-i18n="act.music">Sala de mÃºsica</h3><p data-i18n="act.musicDesc">OuÃ§a YouTube e playlists em grupo, com fila e votaÃ§Ã£o.</p><button class="btn-secondary" data-open-music="1" data-i18n="act.open">Abrir</button></div>
+                <div class="activity-card"><div class="activity-art art-video">ðŸŽ¬</div><h3 data-i18n="act.watch">Assistir juntos</h3><p data-i18n="act.watchDesc">Veja vÃ­deos compatÃ­veis sincronizados com sua galera.</p><button class="btn-secondary" data-action="demo-watch" data-i18n="act.open">Abrir</button></div>
+                <div class="activity-card"><div class="activity-art art-game">ðŸŽ®</div><h3 data-i18n="act.games">Minijogos</h3><p data-i18n="act.gamesDesc">Jogue minijogos rÃ¡pidos direto na chamada.</p><button class="btn-secondary" data-action="demo-game" data-i18n="act.open">Abrir</button></div>
+                <div class="activity-card"><div class="activity-art art-event">ðŸ“…</div><h3 data-i18n="act.events">Eventos</h3><p data-i18n="act.eventsDesc">Agende reuniÃµes, festas, partidas e transmissÃµes.</p><button class="btn-secondary" data-action="demo-event" data-i18n="act.open">Abrir</button></div>
+              </div>
+              <div class="panel-card" style="margin-top:20px;"><h3 data-i18n="act.activeNow">Atividades em tempo real dos amigos</h3><div id="activity-feed" class="activity-feed"></div></div>
+            </div>
+          </div>
+          <div id="view-nitro-free" class="view">
+            <div class="simple-page free-page">
+              <div class="free-hero"><p class="novelties-eyebrow">TUCANCORD</p><h2 data-i18n="free.title">Tudo. GrÃ¡tis. Para todos.</h2><p data-i18n="free.subtitle">No TucanCord nÃ£o existe Nitro, Premium, VIP ou assinatura. Tudo que outros apps trancam atrÃ¡s de pagamento jÃ¡ vem liberado para vocÃª â€” de graÃ§a, para sempre.</p></div>
+              <div class="free-grid" id="free-grid"></div>
+            </div>
+          </div>
+          <div id="view-shop" class="view">
+            <div class="simple-page">
+              <div class="simple-page-header"><h2 data-i18n="shop.title">Loja de temas da comunidade</h2><p data-i18n="shop.subtitle">Publique, compartilhe e instale temas criados pela comunidade. Tudo gratuito.</p></div>
+              <div class="theme-gallery" id="theme-gallery"></div>
+            </div>
+          </div>
+        </div>
+        <aside class="member-list" id="member-list"><div class="member-list-inner" id="member-list-inner"></div></aside>
+      </div>
+    </main>
+  </div>
+
+  <!-- CALL OVERLAY -->
+  <div id="call-overlay" class="call-overlay hidden">
+    <div class="call-top"><div class="call-top-left"><span class="call-badge-live" id="call-badge">CHAMADA DE VOZ</span><span class="call-channel-name" id="call-channel-name"># Sala de voz</span></div><div class="call-top-right"><span class="call-timer" id="call-timer">00:00</span><span class="call-region" id="call-region">ðŸŒ Auto (Global)</span></div></div>
+    <div class="call-stage"><div class="call-tiles" id="call-tiles"></div></div>
+    <div class="call-controls">
+      <button class="call-ctrl" id="call-mic" data-tooltip="Microfone">ðŸŽ™ï¸</button>
+      <button class="call-ctrl" id="call-cam" data-tooltip="CÃ¢mera">ðŸ“·</button>
+      <button class="call-ctrl" id="call-screen" data-tooltip="Compartilhar tela">ðŸ–¥ï¸</button>
+      <button class="call-ctrl" id="call-music" data-tooltip="MÃºsica (Jockie nativo)">ðŸŽµ</button>
+      <button class="call-ctrl" id="call-effects" data-tooltip="Efeitos">âœ¨</button>
+      <button class="call-ctrl danger" id="call-hangup" data-tooltip="Desconectar">ðŸ“ž</button>
+    </div>
+    <p class="call-note" data-i18n="call.note">Chamadas globais com roteamento inteligente â€” funciona entre paÃ­ses, sem restriÃ§Ãµes geogrÃ¡ficas.</p>
+  </div>
+
+  <!-- MUSIC PANEL -->
+  <div id="music-panel" class="music-panel hidden">
+    <div class="music-panel-header"><div><p class="novelties-eyebrow" data-i18n="music.eyebrow">MÃšSICA NATIVA</p><h3 data-i18n="music.title">TucanCord Music</h3></div><button class="icon-btn" id="music-close">âœ•</button></div>
+    <div class="music-search"><input type="text" id="music-search-input" placeholder="Buscar no YouTube ou colar link..." data-i18n-placeholder="music.searchPh"><button class="btn-primary" id="music-search-btn" data-i18n="music.play">Tocar</button></div>
+    <div class="music-now"><div class="music-now-art" id="music-now-art">â™ª</div><div class="music-now-meta"><div class="music-now-title" id="music-now-title" data-i18n="music.nothing">Nada tocando</div><div class="music-now-sub" id="music-now-sub" data-i18n="music.nothingSub">Busque um vÃ­deo do YouTube ou cole um link para comeÃ§ar.</div><div class="music-progress"><div class="music-progress-bar" id="music-progress-bar"></div></div></div></div>
+    <div class="music-controls"><button class="icon-btn" id="music-prev">â®</button><button class="icon-btn music-play-btn" id="music-toggle">â–¶</button><button class="icon-btn" id="music-next">â­</button><button class="icon-btn" id="music-shuffle">ðŸ”€</button><button class="icon-btn" id="music-loop">ðŸ”</button><div class="music-vol"><span>ðŸ”Š</span><input type="range" id="music-volume" min="0" max="100" value="80"></div></div>
+    <div class="music-tabs"><button class="music-tab active" data-mtab="queue" data-i18n="music.queue">Fila</button><button class="music-tab" data-mtab="playlists" data-i18n="music.playlists">Playlists</button></div>
+    <div id="music-queue-list" class="music-queue-list"></div>
+    <div id="music-playlists" class="music-queue-list hidden"></div>
+    <p class="music-foot" data-i18n="music.foot">IntegraÃ§Ã£o nativa inspirada no Jockie Music. ReproduÃ§Ã£o via fontes compatÃ­veis/autorizadas â€” sem contornar DRM.</p>
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div id="settings-overlay" class="settings-overlay hidden" aria-hidden="true">
+    <div class="settings-shell">
+      <aside class="settings-sidebar">
+        <div class="settings-sidebar-inner">
+          <div class="settings-search-wrap"><input type="text" id="settings-search" class="settings-search" placeholder="Buscar configuraÃ§Ã£o" data-i18n-placeholder="settings.search"></div>
+          <div class="settings-group"><p class="settings-group-label" data-i18n="settings.group.user">CONFIGURAÃ‡Ã•ES DE USUÃRIO</p>
+            <button class="settings-item active" data-settings="account" data-i18n="settings.account">Minha conta</button>
+            <button class="settings-item" data-settings="profile" data-i18n="settings.profile">Meu perfil</button>
+            <button class="settings-item" data-settings="personalization" data-i18n="settings.personalization">PersonalizaÃ§Ã£o</button>
+            <button class="settings-item" data-settings="appearance" data-i18n="settings.appearance">Temas e aparÃªncia</button>
+            <button class="settings-item" data-settings="notifications" data-i18n="settings.notifications">NotificaÃ§Ãµes</button>
+            <button class="settings-item" data-settings="sounds" data-i18n="settings.sounds">Sons</button>
+            <button class="settings-item" data-settings="accessibility" data-i18n="settings.accessibility">Acessibilidade</button>
+            <button class="settings-item" data-settings="language" data-i18n="settings.language">Idiomas</button>
+          </div>
+          <div class="settings-group"><p class="settings-group-label" data-i18n="settings.group.privacy">PRIVACIDADE E SEGURANÃ‡A</p>
+            <button class="settings-item" data-settings="privacy" data-i18n="settings.privacy">Privacidade</button>
+            <button class="settings-item" data-settings="security" data-i18n="settings.security">SeguranÃ§a</button>
+            <button class="settings-item" data-settings="connections" data-i18n="settings.connections">ConexÃµes</button>
+            <button class="settings-item" data-settings="friends" data-i18n="settings.friends">Amigos</button>
+          </div>
+          <div class="settings-group"><p class="settings-group-label" data-i18n="settings.group.app">APP</p>
+            <button class="settings-item" data-settings="voice" data-i18n="settings.voice">Voz e vÃ­deo</button>
+            <button class="settings-item" data-settings="chat" data-i18n="settings.chat">Mensagens e arquivos</button>
+            <button class="settings-item" data-settings="keybinds" data-i18n="settings.keybinds">Atalhos</button>
+            <button class="settings-item" data-settings="advanced" data-i18n="settings.advanced">Ferramentas avanÃ§adas</button>
+          </div>
+          <div class="settings-group"><p class="settings-group-label" data-i18n="settings.group.server">SERVIDOR (ADMIN)</p>
+            <button class="settings-item" data-settings="srv-overview" data-i18n="settings.srvOverview">VisÃ£o geral</button>
+            <button class="settings-item" data-settings="srv-roles" data-i18n="settings.srvRoles">Cargos e automaÃ§Ã£o</button>
+            <button class="settings-item" data-settings="srv-moderation" data-i18n="settings.srvModeration">ModeraÃ§Ã£o e seguranÃ§a</button>
+            <button class="settings-item" data-settings="srv-logs" data-i18n="settings.srvLogs">Registros (Auditoria)</button>
+            <button class="settings-item" data-settings="srv-welcome" data-i18n="settings.srvWelcome">Boas-vindas e verificaÃ§Ã£o</button>
+            <button class="settings-item" data-settings="srv-automations" data-i18n="settings.srvAutomations">AutomaÃ§Ãµes</button>
+            <button class="settings-item" data-settings="srv-community" data-i18n="settings.srvCommunity">Comunidade (tickets, sugestÃµes, eventos)</button>
+          </div>
+          <div class="settings-group"><p class="settings-group-label" data-i18n="settings.group.help">AJUDA</p>
+            <button class="settings-item" data-settings="whatsnew" data-i18n="settings.whatsnew">Novidades do TucanCord</button>
+            <button class="settings-item" data-settings="about" data-i18n="settings.about">Sobre o TucanCord</button>
+          </div>
+          <div class="settings-group"><button class="settings-item danger-text" id="settings-logout" data-i18n="settings.logout">Sair</button></div>
+        </div>
+      </aside>
+      <main class="settings-content"><div class="settings-content-inner" id="settings-content-inner"></div></main>
+      <div class="settings-close-wrap"><button class="settings-close-btn" id="settings-close" aria-label="Fechar"><span class="settings-close-x">âœ•</span><span class="settings-close-label">ESC</span></button></div>
+    </div>
+  </div>
+
+  <!-- GENERIC MODAL -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal" id="modal">
+      <div class="modal-header"><h3 id="modal-title"></h3><button class="icon-btn" id="modal-close">âœ•</button></div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <div id="profile-popover" class="profile-popover hidden"></div>
+  <div id="context-menu" class="context-menu hidden"></div>
+  <div id="toast-wrap" class="toast-wrap"></div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function(){ navigator.serviceWorker.register('./sw.js').catch(function(){}); });
+    }
+  </script>
+</body>
+</html>
+
+
+

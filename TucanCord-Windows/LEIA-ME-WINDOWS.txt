@@ -1,0 +1,14 @@
+﻿TucanCord - Versao Windows
+==========================
+Como usar:
+1. Extraia toda a pasta.
+2. Abra "TucanCord.exe" (recomendado) OU "Abrir-TucanCord.bat".
+3. O TucanCord abre em modo app (Edge/Chrome) carregando o index.html local.
+
+Arquivos:
+- TucanCord.exe          -> Launcher (abre o app em janela de app)
+- Abrir-TucanCord.bat    -> Abre o app (alternativa .bat)
+- Gerar-EXE.bat          -> Recompila o EXE a partir do .cs (usa csc.exe do .NET Framework)
+- TucanCord-Launcher.cs  -> Codigo-fonte do launcher
+
+Observacao: mantenha todos os arquivos na mesma pasta.

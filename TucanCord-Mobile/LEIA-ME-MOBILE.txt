@@ -1,0 +1,5 @@
+﻿TucanCord - Versao Mobile (Web)
+===============================
+Esta pasta contem a versao web responsiva do TucanCord.
+- Abra index.html no navegador do celular (ou hospede a pasta).
+- Para gerar um APK Android, use o projeto TucanCord-Android.zip / pasta TucanCord-Android.
